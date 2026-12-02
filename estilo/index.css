@@ -32,7 +32,10 @@ h1 {
 }
 
 main, footer {
-    margin: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 30px;
+    margin-right: 30px;
 }
 
 h2 , p {
@@ -53,22 +56,6 @@ h2 {
     font-size: xx-large;
 }
 
-
-.caja {
-    display: flex;
-    flex-direction: row;
-
-    background-color:white;
-    margin-top: 10px;
-    margin-bottom: 10px;
-
-    margin-right: 30%;
-}
-
-.maintext {
-    width: 80%;
-}
-
 img {
     align-self: center;
     height: 178px;
@@ -76,5 +63,15 @@ img {
 
     margin-top: 1px;
     margin-bottom: 1px;
-    margin-right: 3px;
+    margin-right: 15px;
+}
+
+.caja {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    background-color:white;
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
