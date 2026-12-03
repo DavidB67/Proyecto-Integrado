@@ -1,0 +1,71 @@
+
+body {
+    padding-bottom: 80px;
+}
+
+h3 {
+    margin: 5px;
+}
+
+.listado {
+    display: flex;
+    flex-direction: column;
+}
+
+.Tprod {
+    background-color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+    border-color: rgba(0, 0, 0, 0);
+    border-bottom: solid 1.5px black;
+    border-style: dashed;
+
+    width: 14em;
+    text-align: center;
+}
+
+.prod {
+    background-color: white;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;  
+    
+}
+
+.elem {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    margin-top: 10px;
+    margin-bottom: 10px;    
+}
+
+.elem div {
+    width: 200px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-right: 10px;
+    margin-left: 10px;
+
+    border: solid 1px black;
+
+    text-align: center;
+}
+
+img {
+    width: 100%;
+
+    object-fit: contain;
+    object-position: center;
+}
+
+button {
+    margin-bottom: 5px;
+}
+
+button:hover {
+    cursor: pointer;
+}

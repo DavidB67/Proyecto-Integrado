@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contacto</title>
+        <link rel="stylesheet" href="estilo/index.css">
+        <link rel="stylesheet" href="estilo/contacto.css">
+        <link rel="icon" type="image/png" href="imágenes/favicon.png">
+    </head>
+
+    <body>
+        <header>
+            <h1>PC Upgrader</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Índice</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><b><a href="#">Contacto</a></b></li>
+                    <li><a href="ubicacion.html">Ubicación</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="formulario">
+                <h2>Contacta con nosotros</h2>
+                <p class="intro">Cuéntanos qué le pasa a tu equipo o qué quieres mejorar y te responderemos lo antes posible.</p>
+
+                <form action="#" method="post">
+                    <div class="fila">
+                        <div class="campo">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo electrónico <span class="opcional">(opcional)</span></label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="asunto">Asunto</label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="reparacion">Reparación</option>
+                            <option value="ampliacion">Ampliación (RAM, SSD...)</option>
+                            <option value="montaje">Montaje de PC a medida</option>
+                            <option value="presupuesto">Pedir presupuesto</option>
+                            <option value="tienda">Consulta sobre la tienda</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" placeholder="Describe tu problema o tu consulta" required></textarea>
+                    </div>
+
+                    <div class="campo check">
+                        <input type="checkbox" id="privacidad" name="privacidad" required>
+                        <label for="privacidad">He leído y acepto la política de privacidad</label>
+                    </div>
+
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <em>Copyright: &copy; 2026 PC Upgrader. Todos los derechos reservados</em>
+            <em>952 673 367 · info@pcupgrader.es</em>
+        </footer>
+
+    </body>
+</html>

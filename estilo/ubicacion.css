@@ -1,0 +1,40 @@
+/* Estilos propios de la página de ubicación.
+   El resto (body, header, nav, footer) viene de index.css */
+
+.ubicacion {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;          /* en pantallas estrechas el mapa baja debajo de los datos */
+    gap: 20px;
+
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.datos {
+    flex: 1 1 280px;          /* ocupa lo que pueda, pero nunca menos de 280px */
+}
+
+.datos h2 {
+    margin-bottom: 15px;
+}
+
+.datos p {
+    font-size: large;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.mapa {
+    flex: 2 1 400px;          /* el mapa es el doble de ancho que los datos */
+    min-height: 350px;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    border: 0;
+    border-radius: 10px;
+}

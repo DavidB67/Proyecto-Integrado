@@ -1,0 +1,112 @@
+.formulario {
+    background-color: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 10px auto;
+    max-width: 700px;
+}
+
+.formulario h2 {
+    margin-bottom: 10px;
+}
+
+.intro {
+    font-size: large;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.fila {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.fila .campo {
+    flex: 1;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: large;
+    margin-bottom: 5px;
+}
+
+.opcional {
+    font-size: small;
+    color: gray;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    font-family: inherit;
+    font-size: large;
+    padding: 10px;
+    border: 2px solid rgb(201, 201, 201);
+    border-radius: 10px;
+    background-color: white;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: rgb(180, 201, 219);
+    box-shadow: 0 0 0 3px rgba(180, 201, 219, 0.5);
+}
+
+.campo.check {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.campo.check label {
+    margin-bottom: 0;
+    font-size: medium;
+}
+
+.campo.check input {
+    width: 20px;
+    height: 20px;
+}
+
+button {
+    font-family: inherit;
+    font-size: x-large;
+    color: black;
+    background-color: rgb(201, 201, 201);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(180, 201, 219);
+}
+
+
+.fila {
+    flex-direction: column;
+    gap: 0;
+}
+
+
+p:hover, h1:hover, h2:hover, h3:hover, h4:hover, em:hover, b a {
+    cursor: default;
+}
