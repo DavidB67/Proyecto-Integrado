@@ -3,9 +3,6 @@ body {
     padding-bottom: 80px;
 }
 
-h3 {
-    margin: 5px;
-}
 
 .listado {
     display: flex;
@@ -13,6 +10,12 @@ h3 {
 }
 
 .Tprod {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Tprod h3 {
     background-color: white;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
@@ -23,6 +26,12 @@ h3 {
 
     width: 14em;
     text-align: center;
+
+    margin-bottom: 0;
+    margin-top: 5px;
+    margin-right: 5px;
+    margin-left: 0;
+    padding-bottom: 5px;
 }
 
 .prod {
@@ -68,4 +77,12 @@ button {
 
 button:hover {
     cursor: pointer;
+}
+
+textarea {
+    padding-right: 20px;
+    margin-right: 45px;
+    height: 20px;
+
+    align-self: flex-end;
 }
